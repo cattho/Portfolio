@@ -33,3 +33,6 @@ Server/config.js
 # Next.js
 .next/
 out/
+
+# local documentation
+/bitacora.md
