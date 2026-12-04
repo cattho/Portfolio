@@ -1,70 +1,79 @@
+import { useCallback, useEffect, useMemo, useState } from "react";
 import Particles from "react-tsparticles";
 import { loadSlim } from "tsparticles-slim";
-import { useCallback } from "react";
+import { useTheme } from "../contexts/ThemeContext";
 
 function Particle() {
- 
+  const { theme } = useTheme();
+  const [reduceMotion, setReduceMotion] = useState(true);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const updateMotionPreference = () => setReduceMotion(mediaQuery.matches);
+
+    updateMotionPreference();
+    mediaQuery.addEventListener("change", updateMotionPreference);
+
+    return () => {
+      mediaQuery.removeEventListener("change", updateMotionPreference);
+    };
+  }, []);
+
   const particlesInit = useCallback(async (engine) => {
-    console.log("particulas iniciadas",engine);
     await loadSlim(engine);
   }, []);
-  
-  const particlesLoaded = useCallback(async (container) => {
-     console.log("particulas cargadas",container);
-  }, []);
-  
-  const options = {
-    particles: {
-      number: {
-        value: 160,
-        density: {
-          enable: true,
-          value_area: 1500,
-        },
-      },
-      links: {
-        enable: false,
-        opacity: 0.03,
-      },
-      move: {
-        direction: "right",
-        speed: 0.05,
-      },
-      size: {
-        value: 1,
-      },
-      opacity: {
-        anim: {
-          enable: true,
-          speed: 1,
-          opacity_min: 0.05,
-        },
-      },
-    },
-    interactivity: {
-      events: {
-        onClick: {
-          enable: true,
-          mode: "push",
-        },
-      },
-      modes: {
-        push: {
-          particles_nb: 1,
-        },
-      },
-    },
-    detectRetina: true,
-  };
 
-  return (
-    <Particles
-      id="tsparticles"
-      init={particlesInit}
-      loaded={particlesLoaded}
-      options={options}
-    />
+  const options = useMemo(
+    () => ({
+      fullScreen: {
+        enable: false,
+      },
+      background: {
+        color: {
+          value: "transparent",
+        },
+      },
+      particles: {
+        number: {
+          value: 160,
+          density: {
+            enable: true,
+            value_area: 1500,
+          },
+        },
+        color: {
+          value: theme === "dark" ? "#f5f5f7" : "#52525b",
+        },
+        shape: {
+          type: "circle",
+        },
+        links: {
+          enable: false,
+        },
+        move: {
+          enable: !reduceMotion,
+          direction: "right",
+          speed: 0.12,
+        },
+        size: {
+          value: 1.4,
+        },
+        opacity: {
+          value: theme === "dark" ? 0.8 : 0.55,
+          anim: {
+            enable: !reduceMotion,
+            speed: 0.6,
+            opacity_min: 0.2,
+            sync: false,
+          },
+        },
+      },
+      detectRetina: true,
+    }),
+    [reduceMotion, theme]
   );
+
+  return <Particles id="tsparticles" init={particlesInit} options={options} />;
 }
 
 export default Particle;

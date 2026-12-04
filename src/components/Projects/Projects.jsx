@@ -1,37 +1,59 @@
-import { Container, Row, Col } from "react-bootstrap";
+import { Col, Container, Row } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
+
+const projects = [
+  {
+    title: "Code Playground",
+    description:
+      "Playground interactivo para experimentar con HTML, CSS y JavaScript desde el navegador, sin necesidad de configurar un entorno local.",
+    highlights: [
+      "Edición y vista previa de código en tiempo real.",
+      "Editor Monaco, con una experiencia similar a Visual Studio Code.",
+    ],
+    technologies: ["React", "Vite", "Tailwind CSS", "Monaco Editor"],
+    imgPath: "/Assets/Projects/project-code-playground.svg",
+    imgWidth: 800,
+    imgHeight: 619,
+    imgAlt: "Ilustración del proyecto Code Playground",
+    ghLink: "https://github.com/cattho/playgroundCode",
+    demoLink: "https://playground-code.vercel.app",
+  },
+  {
+    title: "CatalogoYa — Catálogo digital",
+    description:
+      "Solución para que pequeños negocios creen su catálogo, administren productos y reciban pedidos organizados a través de WhatsApp.",
+    highlights: [
+      "Autenticación y administración de productos.",
+      "Panel administrativo y gestión de datos con Supabase.",
+      "Pedidos preparados para enviarse por WhatsApp.",
+    ],
+    technologies: ["React Router 7", "TypeScript", "Supabase"],
+    imgPath: "/Assets/Projects/project-digital-store.svg",
+    imgWidth: 960,
+    imgHeight: 556,
+    imgAlt: "Ilustración del proyecto CatalogoYa",
+    ghLink: "https://github.com/cattho/digital-catalog",
+    demoLink: "https://digital-catalog-one.vercel.app",
+  },
+];
 
 function Projects() {
   return (
     <Container fluid className="project-section">
       <Container>
         <h1 className="project-heading">
-          Mis trabajos <strong className="orange">Recientes </strong>
+          Proyectos <strong className="orange">seleccionados</strong>
         </h1>
-        <p style={{ color: "var(--text-color)" }}>
-          Aqui hay algunos proyectos en los que he trabajado recientemente.
+        <p className="projects-intro">
+          Una selección de aplicaciones en las que he trabajado, con sus
+          funcionalidades principales, tecnologías y enlaces para explorarlas.
         </p>
-        <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath="Assets/Projects/project-code-playground.svg"
-              isBlog={false}
-              title="Code Playground"
-              description="Pequeño playground interactivo creado con ReactJS, Vite, Tailwind y el editor de código Monaco. Permite experimentar y probar rápidamente código HTML, CSS y JavaScript de manera sencilla y eficiente."
-              ghLink="https://github.com/cattho/playgroundCode"
-              demoLink="https://playground-code.vercel.app"
-            />
-          </Col>
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath="Assets/Projects/project-digital-store.svg"
-              isBlog={false}
-              title="Catalogo digital MVP"
-              description="MVP de catálogo interactivo para pequeños negocios. Desarrollado con React Router 7 y TypeScript, integrado con Supabase para la gestión de base de datos relacional y autenticación, permitiendo una administración ágil y directa de productos."
-              ghLink="https://github.com/cattho/digital-catalog"
-              demoLink="https://digital-catalog-jbm9zgqzm-sebastian-giraldos-projects-8f606108.vercel.app"
-            />
-          </Col>
+        <Row className="projects-grid">
+          {projects.map((project) => (
+            <Col md={6} lg={5} key={project.title} className="project-card d-flex">
+              <ProjectCard {...project} />
+            </Col>
+          ))}
         </Row>
       </Container>
     </Container>

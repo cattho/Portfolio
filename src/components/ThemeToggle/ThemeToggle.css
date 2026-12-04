@@ -7,8 +7,9 @@
 }
 
 .theme-toggle {
+  color: #111111;
   background: var(--toggle-bg);
-  border: none;
+  border: 1px solid var(--toggle-border);
   cursor: pointer;
   padding: 4px;
   border-radius: 50px;
@@ -22,6 +23,15 @@
 .theme-toggle:hover {
   transform: scale(1.05);
   box-shadow: var(--toggle-hover-shadow);
+}
+
+.theme-toggle.light .toggle-track {
+  border-color: #85858e;
+}
+
+.theme-toggle.dark .toggle-track,
+.theme-toggle[aria-pressed="true"] .toggle-track {
+  border-color: var(--accent-color);
 }
 
 .toggle-track {
@@ -38,6 +48,7 @@
   width: 26px;
   height: 26px;
   background: var(--toggle-thumb-bg);
+  border: 1px solid rgba(0, 0, 0, 0.18);
   border-radius: 50%;
   position: absolute;
   top: 50%;
@@ -59,6 +70,7 @@
 
 .toggle-icon {
   font-size: 14px;
+  line-height: 1;
   transition: all 0.3s ease;
 }
 

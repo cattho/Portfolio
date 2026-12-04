@@ -1,36 +1,37 @@
-import React from "react";
 import Card from "react-bootstrap/Card";
 import { ImPointRight } from "react-icons/im";
 
 function AboutCard() {
   return (
-    <Card className='quote-card-view'>
+    <Card className="quote-card-view">
       <Card.Body>
-        <blockquote className='blockquote mb-0'>
-          <p style={{ textAlign: "justify" }}>
-            Hola a todos, soy <span className='orange'>Sebastian Giraldo </span>
-            de <span className='orange'> Ibagué, Colombia.</span>
-            <br />
-            Actualmente desarrollo aplicaciones de manera autonoma.
-            <br />
-            <br />
-            Ademas de desarrollar, me encanta realizar otras actividades!
-          </p>
-          <ul>
-            <li className='about-activity'>
-              <ImPointRight /> Aprender continuamente otra habilidades
-            </li>
-            <li className='about-activity'>
-              <ImPointRight /> Jugar Videojuegos
-            </li>
-            <li className='about-activity'>
-              <ImPointRight /> Viajar
-            </li>
-          </ul>
+        <p className="about-biography">
+          Hola, soy <span className="orange">Sebastian Giraldo</span>, de{" "}
+          <span className="orange">Ibagué, Colombia</span>.
+        </p>
+        <p className="about-biography">
+          Desarrollo aplicaciones de forma autónoma y disfruto convertir
+          necesidades concretas en soluciones web útiles. Mi trabajo se centra
+          en JavaScript y su ecosistema, especialmente React, Next.js y Node.js.
+        </p>
+        <p className="about-biography">
+          Además de desarrollar, me encanta dedicar tiempo a otras actividades:
+        </p>
+        <ul className="about-activities">
+          <li className="about-activity">
+            <ImPointRight aria-hidden="true" /> Aprender continuamente nuevas habilidades
+          </li>
+          <li className="about-activity">
+            <ImPointRight aria-hidden="true" /> Jugar videojuegos
+          </li>
+          <li className="about-activity">
+            <ImPointRight aria-hidden="true" /> Viajar
+          </li>
+        </ul>
 
-          <p style={{ color: "var(--accent-color)" }}>
-            "La disciplina es la clave para transformar sueños en realidades tangibles!"{" "}
-          </p>
+        <blockquote className="about-quote">
+          “La disciplina es la clave para transformar sueños en realidades
+          tangibles”.
         </blockquote>
       </Card.Body>
     </Card>

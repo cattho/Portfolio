@@ -1,56 +1,57 @@
-import React from "react";
-import { Container, Row } from "react-bootstrap";
 import Button from "react-bootstrap/Button";
+import { Col, Container, Row } from "react-bootstrap";
 import { AiOutlineDownload } from "react-icons/ai";
+import { BiLinkExternal } from "react-icons/bi";
 
 function ResumeNew() {
   const cvPath = "/Assets/Cv-Juan-Sebastian-Giraldo-Varon-frontendjr.pdf";
 
   return (
-    <div>
-      <Container fluid className="resume-section">
-        <Row
-          style={{
-            justifyContent: "center",
-            position: "relative",
-            marginBottom: "20px",
-          }}
-        >
-          <Button
-            variant="primary"
-            href={cvPath}
-            target="_blank"
-            style={{ maxWidth: "250px" }}
-          >
-            <AiOutlineDownload />
-            &nbsp;Descargar CV
-          </Button>
-        </Row>
+    <Container fluid className="resume-section">
+      <Row className="justify-content-center">
+        <Col xs={12} className="resume-header">
+          <h1>Currículum</h1>
+          <p>Consulta mi experiencia o descarga el documento en formato PDF.</p>
+          <div className="resume-actions">
+            <Button
+              variant="primary"
+              href={cvPath}
+              download="CV-Sebastian-Giraldo.pdf"
+            >
+              <AiOutlineDownload aria-hidden="true" /> Descargar CV
+            </Button>
+            <Button
+              variant="outline-primary"
+              href={cvPath}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="resume-open-button"
+            >
+              <BiLinkExternal aria-hidden="true" /> Abrir en otra pestaña
+            </Button>
+          </div>
+        </Col>
+      </Row>
 
-        {/* El Visor Nativo del PDF */}
-        <Row
-          className="resume d-flex justify-content-center"
-          style={{ minHeight: "750px" }}
+      <Row className="resume d-flex justify-content-center">
+        <object
+          data={cvPath}
+          type="application/pdf"
+          width="100%"
+          height="800px"
+          className="resume-viewer"
+          aria-label="Currículum de Sebastian Giraldo en formato PDF"
         >
-          <object
-            data={cvPath}
-            type="application/pdf"
-            width="100%"
-            height="800px"
-            style={{
-              borderRadius: "8px",
-              boxShadow: "0 4px 12px rgba(0,0,0,0.1)",
-            }}
-          >
-            {/* Mensaje de respaldo por si el navegador es muy viejo */}
-            <p>
-              Tu navegador no soporta ver el PDF directamente.
-              <a href={cvPath}> Haz clic aquí para descargarlo.</a>
-            </p>
-          </object>
-        </Row>
-      </Container>
-    </div>
+          <p>
+            Tu navegador no puede mostrar el PDF directamente. Puedes{" "}
+            <a href={cvPath} download="CV-Sebastian-Giraldo.pdf">
+              descargar el currículum aquí
+            </a>
+            .
+          </p>
+        </object>
+      </Row>
+    </Container>
   );
 }
 

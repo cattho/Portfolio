@@ -1,42 +1,36 @@
-import React from "react";
 import { Col, Row } from "react-bootstrap";
 import {
-  DiJavascript1,
-  DiReact,
-  DiNodejs,
-  DiMongodb,
-  DiPython,
   DiGit,
+  DiJavascript1,
+  DiMongodb,
+  DiNodejs,
+  DiPython,
+  DiReact,
 } from "react-icons/di";
 import { SiFirebase, SiNextdotjs } from "react-icons/si";
 
+const technologies = [
+  { name: "JavaScript", Icon: DiJavascript1 },
+  { name: "Node.js", Icon: DiNodejs },
+  { name: "React", Icon: DiReact },
+  { name: "MongoDB", Icon: DiMongodb },
+  { name: "Next.js", Icon: SiNextdotjs },
+  { name: "Git", Icon: DiGit },
+  { name: "Firebase", Icon: SiFirebase },
+  { name: "Python", Icon: DiPython },
+];
+
 function Techstack() {
   return (
-    <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      <Col xs={4} md={2} className='tech-icons'>
-        <DiJavascript1 />
-      </Col>
-      <Col xs={4} md={2} className='tech-icons'>
-        <DiNodejs />
-      </Col>
-      <Col xs={4} md={2} className='tech-icons'>
-        <DiReact />
-      </Col>
-      <Col xs={4} md={2} className='tech-icons'>
-        <DiMongodb />
-      </Col>
-      <Col xs={4} md={2} className='tech-icons'>
-        <SiNextdotjs />
-      </Col>
-      <Col xs={4} md={2} className='tech-icons'>
-        <DiGit />
-      </Col>
-      <Col xs={4} md={2} className='tech-icons'>
-        <SiFirebase />
-      </Col>
-      <Col xs={4} md={2} className='tech-icons'>
-        <DiPython />
-      </Col>
+    <Row className="stack-list" aria-label="Tecnologías que utilizo">
+      {technologies.map(({ name, Icon }) => (
+        <Col xs={6} sm={4} md={3} lg={2} key={name} className="tech-icon-col">
+          <div className="tech-icons">
+            <Icon aria-hidden="true" />
+            <span className="tech-label">{name}</span>
+          </div>
+        </Col>
+      ))}
     </Row>
   );
 }

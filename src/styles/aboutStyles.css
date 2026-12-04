@@ -1,56 +1,110 @@
 .about-section {
-    position: relative !important;
-    padding-top: 150px !important;
-    padding-bottom: 30px !important;
-    color: var(--text-color) !important;
+  position: relative !important;
+  padding-top: 130px !important;
+  padding-bottom: 60px !important;
+  color: var(--text-color) !important;
+}
+
+.about-heading {
+  padding-bottom: 20px;
+  font-size: 2.1rem;
+}
+
+.about-img {
+  align-self: center;
+  padding: 40px 0 50px !important;
+}
+
+.about-biography {
+  text-align: left;
+}
+
+.about-activities {
+  padding-left: 0;
+}
+
+.about-activity {
+  padding: 4px 0;
+  color: var(--text-color);
+  list-style: none !important;
+  text-align: left;
+}
+
+.about-activity svg {
+  margin-right: 6px;
+  color: var(--accent-color);
+}
+
+.about-quote {
+  margin: 24px 0 0;
+  color: var(--accent-color);
+  font-style: italic;
+  text-align: left;
+}
+
+.stack-list {
+  justify-content: center;
+  padding-bottom: 50px;
+}
+
+.tech-icon-col {
+  display: flex;
+  padding: 12px !important;
+}
+
+.tech-icons {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 145px;
+  margin: 0 !important;
+  padding: 16px 10px !important;
+  color: var(--text-color);
+  background-color: var(--card-bg-color);
+  border: 1px solid var(--accent-color);
+  border-radius: 8px !important;
+  box-shadow: var(--shadow-light) !important;
+  font-size: 4rem !important;
+  text-align: center !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.tech-icons:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: var(--shadow-medium) !important;
+}
+
+.tech-label {
+  color: var(--text-color);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.quote-card-view {
+  color: var(--text-color) !important;
+  background-color: transparent !important;
+  border: none !important;
+}
+
+@media (max-width: 767px) {
+  .about-section {
+    padding-top: 110px !important;
   }
-  
+
+  .about-img {
+    padding-top: 0 !important;
+  }
+
+  .tech-icon-col {
+    padding: 8px !important;
+  }
+
   .tech-icons {
-    cursor: pointer;
-    min-height: 2em;
-    font-size: 4.5em !important;
-    margin: 15px !important;
-    padding: 10px !important;
-    opacity: 0.93 !important;
-    border: 1.7px solid var(--accent-color);
-    vertical-align: middle !important;
-    text-align: center !important;
-    border-radius: 5px !important;
-    display: table !important;
-    box-shadow: 2.5px 3.2px 3px 1px var(--accent-color) !important;
-    overflow: hidden !important;
-    transition: all 0.4s ease 0s !important;
+    min-height: 125px;
+    font-size: 3.2rem !important;
   }
-  
-  @media (max-width: 767px) {
-    .tech-icons {
-      margin: 10px !important;
-    }
-  }
-  
-  .tech-icons:hover {
-    transform: scale(1.03) !important;
-    overflow: hidden !important;
-  }
-  .tech-icon-images {
-    padding: 20px !important;
-    line-height: 1.6 !important;
-  }
-  
-  .quote-card-view {
-    border: none !important;
-    color: var(--text-color) !important;
-    background-color: transparent !important;
-  }
-  
-  .about-activity {
-    list-style: none !important;
-    text-align: left !important;
-    padding-left: 1px !important;
-  }
-  
-  @media (max-width: 767px) {
-    .about-img {
-      padding-top: 0 !important;
-    }
-  }
+}

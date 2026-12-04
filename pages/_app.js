@@ -1,12 +1,13 @@
-import { useState, useEffect } from "react";
-import Preloader from "../src/components/Pre";
 import NavBar from "../src/components/NavBar";
+import Footer from "../src/components/Footer";
+import Particle from "../src/components/Particle";
 import ThemeToggle from "../src/components/ThemeToggle/ThemeToggle.jsx";
 import { ThemeProvider } from "../src/contexts/ThemeContext";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "../src/components/ThemeToggle/ThemeToggle.css";
 import "../src/styles/App.css";
 import "../src/styles/aboutStyles.css";
+import "../src/styles/footerStyles.css";
 import "../src/styles/homeStyles.css";
 import "../src/styles/index.css";
 import "../src/styles/navStyles.css";
@@ -15,24 +16,19 @@ import "../src/styles/resumeStyles.css";
 import "../src/styles/style.css";
 
 function MyApp({ Component, pageProps }) {
-  const [load, upadateLoad] = useState(true);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      upadateLoad(false);
-    }, 1200);
-
-    return () => clearTimeout(timer);
-  }, []);
-
   return (
     <ThemeProvider>
-      <Preloader load={load} />
-      <div className="App" id={load ? "no-scroll" : "scroll"}>
+      <a className="skip-link" href="#main-content">
+        Saltar al contenido principal
+      </a>
+      <div className="App">
+        <Particle />
         <NavBar />
         <ThemeToggle />
-        {/* <ScrollToTop /> */}
-        <Component {...pageProps} />
+        <main id="main-content">
+          <Component {...pageProps} />
+        </main>
+        <Footer />
       </div>
     </ThemeProvider>
   );

@@ -1,13 +1,13 @@
-import { Container, Row, Col } from "react-bootstrap";
-import Particle from "../Particle";
-import Techstack from "./Techstack";
+import Image from "next/image";
+import { Col, Container, Row } from "react-bootstrap";
+import aboutImage from "../../../public/Assets/about.png";
 import Aboutcard from "./AboutCard";
-import Toolstack from "../About/Toolstack";
+import Techstack from "./Techstack";
+import Toolstack from "./Toolstack";
 
 function About() {
   return (
     <Container fluid className="about-section">
-      {/* <Particle /> */}
       <Container>
         <Row style={{ justifyContent: "center", padding: "10px" }}>
           <Col
@@ -18,28 +18,28 @@ function About() {
               paddingBottom: "50px",
             }}
           >
-            <h1 style={{ fontSize: "2.1em", paddingBottom: "20px" }}>
-              Conoce <strong className="orange">quien soy</strong>
+            <h1 className="about-heading">
+              Conoce <strong className="orange">quién soy</strong>
             </h1>
             <Aboutcard />
           </Col>
-          <Col
-            md={5}
-            style={{ paddingTop: "120px", paddingBottom: "50px" }}
-            className="about-img"
-          >
-            <img src="Assets/about.png" alt="about" className="img-fluid" />
+          <Col md={5} className="about-img">
+            <Image
+              src={aboutImage}
+              alt="Ilustración de Sebastian trabajando en su espacio de desarrollo"
+              className="img-fluid"
+            />
           </Col>
         </Row>
-        <h1 className="project-heading">
-          Habilidades <strong className="orange">Profesionales </strong>
-        </h1>
+        <h2 className="project-heading">
+          Habilidades <strong className="orange">profesionales</strong>
+        </h2>
 
         <Techstack />
 
-        <h1 className="project-heading">
-          <strong className="orange">Herramientas</strong> Que uso
-        </h1>
+        <h2 className="project-heading">
+          <strong className="orange">Herramientas</strong> que uso
+        </h2>
         <Toolstack />
       </Container>
     </Container>

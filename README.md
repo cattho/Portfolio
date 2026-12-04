@@ -1,29 +1,49 @@
 # Mi Portafolio
 
-Este es mi portafolio de servicios, una vitrina para mostrar mis proyectos más destacados y mis habilidades como desarrollador web.
+Portafolio profesional de Sebastian Giraldo: proyectos, habilidades, currículum y medios de contacto.
 
-## 🚀 Tecnologías y Arquitectura
+## 🚀 Tecnologías
 
-El portafolio está construido con **React**, y ha sido migrado a **Next.js** para aprovechar el renderizado del lado del servidor (SSR) y las optimizaciones de rendimiento.
+- React y Next.js.
+- React Bootstrap y CSS.
+- Typewriter Effect y tsParticles.
+- **pnpm** como gestor de paquetes.
 
----
-**NOTA:** El proyecto original fue creado con **Create React App (CRA)**. La migración a Next.js fue una decisión clave para mejorar el rendimiento, la escalabilidad y la SEO.
----
+## ✅ Requisitos
 
-## ✨ Características Principales
+- Node.js 18.17 o superior.
+- pnpm 12.6.0, versión declarada en `package.json`.
 
--   **Rápido y optimizado:** Gracias a Next.js.
--   **Diseño Responsivo:** Se adapta a cualquier dispositivo.
--   **Proyectos dinámicos:** Muestra mis proyectos con detalles clave.
+## 🛠️ Ejecutar el proyecto localmente
 
-## 🛠️ Para ejecutar el proyecto localmente
+1. Clona el repositorio y entra en el directorio:
 
-Sigue estos pasos para ver el portafolio en tu máquina:
+   ```bash
+   git clone <URL-del-repositorio>
+   cd portafolio
+   ```
 
-1.  Clona el repositorio:
-    `git clone`
-2.  Instala las dependencias:
-    `cd [nombre-del-repositorio]`
-    `npm install`
-3.  Inicia el servidor de desarrollo:
-    `npm run dev`
+2. Instala las dependencias:
+
+   ```bash
+   pnpm install
+   ```
+
+3. Inicia el servidor de desarrollo:
+
+   ```bash
+   pnpm dev --port 3000
+   ```
+
+4. Abre [http://localhost:3000](http://localhost:3000).
+
+Usa siempre pnpm y conserva `pnpm-lock.yaml` para que todas las instalaciones reproduzcan las mismas dependencias.
+
+## 📜 Comandos disponibles
+
+```bash
+pnpm dev --port 3000   # Desarrollo
+pnpm lint              # Análisis estático
+pnpm build             # Build de producción
+pnpm start --port 3000 # Servir el build de producción
+```
