@@ -191,8 +191,37 @@
     padding-top: 0 !important;
   }
 
+  .heading {
+    margin-bottom: 0;
+    padding-bottom: 10px;
+    font-size: clamp(1.65rem, 7.5vw, 1.9rem) !important;
+  }
+
+  .heading-name {
+    margin-bottom: 0;
+    font-size: clamp(2rem, 8.5vw, 2.25rem) !important;
+    overflow-wrap: normal;
+  }
+
+  .main-name {
+    display: block;
+    margin-top: 4px;
+  }
+
+  .home-intro {
+    margin: 18px 0;
+    font-size: 1rem;
+  }
+
   .home-typewriter {
-    min-height: 104px;
+    min-height: 76px;
+  }
+
+  .Typewriter__wrapper,
+  .Typewriter__cursor,
+  .typewriter-static {
+    font-size: clamp(1.2rem, 5.5vw, 1.4rem) !important;
+    line-height: 1.3;
   }
 
   .home-main-image {
@@ -212,11 +241,19 @@
 @media (max-width: 480px) {
   .hero-actions {
     flex-direction: column;
-    align-items: stretch;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
   }
 
   .hero-button {
     width: 100%;
+    max-width: 280px;
+    min-height: 44px;
+    padding: 7px 16px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    line-height: 1.25;
   }
 }
 

@@ -615,6 +615,18 @@ Se ejecutará `git add -A`, se revisarán los archivos preparados, se creará el
 
 ---
 
+### 2026-12-03 — Cierre de la jornada
+
+- El usuario pidió detener el servidor y cerrar el trabajo del portafolio por hoy.
+- Se localizó el proceso Next.js del proyecto en el puerto 3000, PID `10236`.
+- La primera regla de seguridad no lo detuvo porque su línea de comando mostraba `next/dist/server/lib/start-server.js` y no el texto `dev` esperado. Se verificó que la ruta pertenecía exactamente a este proyecto y se detuvo con una comprobación corregida.
+- Se confirmó que el puerto 3000 quedó libre.
+- El código y la documentación hasta la entrega anterior permanecen publicados en `origin/main`, commit `aeb7867`.
+- Esta nota de cierre es posterior a ese commit y queda únicamente como cambio local de documentación para una futura entrega autorizada.
+- No se ejecutó ningún commit ni push adicional. Jornada cerrada.
+
+---
+
 ## Plantilla para nuevas entradas
 
 ### AAAA-MM-DD — Título de la jornada

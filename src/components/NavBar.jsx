@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react"; // Importa useEffect
+import { useState, useEffect } from "react";
 import Navbar from "react-bootstrap/Navbar";
 import Nav from "react-bootstrap/Nav";
 import Container from "react-bootstrap/Container";
@@ -36,14 +36,17 @@ function NavBar() {
       expanded={expand}
       fixed="top"
       expand="md"
-      className={navColour ? "sticky" : "navbar"}
+      className={`${navColour ? "sticky" : "navbar"}${
+        expand ? " mobile-menu-open" : ""
+      }`}
     >
       <Container>
         <Navbar.Toggle
           aria-controls="responsive-navbar-nav"
-          onClick={() => {
-            updateExpanded(expand ? false : "expanded");
-          }}
+          aria-label={
+            expand ? "Cerrar menú de navegación" : "Abrir menú de navegación"
+          }
+          onClick={() => updateExpanded((current) => !current)}
         >
           <span></span>
           <span></span>
