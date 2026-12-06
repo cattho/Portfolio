@@ -33,7 +33,7 @@ const projects = [
     imgHeight: 556,
     imgAlt: "Ilustración del proyecto CatalogoYa",
     ghLink: "https://github.com/cattho/digital-catalog",
-    demoLink: "https://digital-catalog-one.vercel.app",
+    demoLink: "https://digital-catalog.catalogoya.workers.dev",
   },
 ];
 
