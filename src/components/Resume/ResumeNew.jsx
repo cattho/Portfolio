@@ -4,7 +4,7 @@ import { AiOutlineDownload } from "react-icons/ai";
 import { BiLinkExternal } from "react-icons/bi";
 
 function ResumeNew() {
-  const cvPath = "/Assets/Cv-Juan-Sebastian-Giraldo-Varon-frontendjr.pdf";
+  const cvPath = "/Assets/JUAN_SEBASTIAN_GIRALDO_VARON_CV.pdf";
 
   return (
     <Container fluid className="resume-section">
