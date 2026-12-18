@@ -100,15 +100,173 @@
   },
   "resume": {
     "title": "Currículum",
-    "description": "Consulta mi experiencia o descarga el documento en formato PDF.",
+    "description": "Explora mi experiencia, proyectos y habilidades, o descarga el currículum en formato PDF.",
     "download": "Descargar CV",
     "open": "Abrir en otra pestaña",
     "filePath": "/Assets/JUAN_SEBASTIAN_GIRALDO_VARON_CV.pdf",
     "downloadName": "CV-Sebastian-Giraldo.pdf",
-    "pdfAria": "Currículum de Sebastian Giraldo en formato PDF",
-    "fallbackPrefix": "Tu navegador no puede mostrar el PDF directamente. Puedes",
-    "fallbackLink": "descargar el currículum aquí",
-    "fallbackSuffix": "."
+    "name": "Juan Sebastián Giraldo Varón",
+    "role": "Desarrollador Frontend · React · Next.js · TypeScript",
+    "contacts": {
+      "aria": "Datos de contacto",
+      "profilesAria": "Perfiles profesionales",
+      "location": "Ibagué, Colombia",
+      "email": "jusegiraldo76@gmail.com",
+      "phone": "+57 320 445 3950"
+    },
+    "summary": {
+      "title": "Resumen profesional",
+      "text": "Desarrollador Frontend especializado en React, Next.js y TypeScript, con sólida base técnica en arquitectura web, consumo de APIs REST e integración de bases de datos relacionales y no relacionales (Supabase, Firebase). Experiencia construyendo aplicaciones web dinámicas enfocadas en rendimiento, modularidad de componentes y maquetación responsive orientada a la experiencia de usuario. Cuenta con más de 10 años de trayectoria en soporte técnico de infraestructura e IT, aportando capacidad analítica para el diagnóstico sistemático de fallas (troubleshooting), trabajo bajo presión y resolución rápida de incidencias en producción."
+    },
+    "experience": {
+      "title": "Experiencia laboral",
+      "items": [
+        {
+          "role": "Desarrollador Web y Consultor TI Freelance",
+          "location": "Ibagué, Colombia",
+          "period": "2010 – Presente",
+          "highlights": [
+            "Desarrollo, maquetación y mantenimiento de sitios web transaccionales con WordPress y WooCommerce, optimizando rendimiento y SEO técnico.",
+            "Diagnóstico, resolución de incidencias y mantenimiento correctivo de infraestructura de cómputo, redes locales y entornos Linux.",
+            "Implementación de componentes personalizados, lógica de navegación y solución de fallas críticas en producción."
+          ]
+        },
+        {
+          "role": "Desarrollador Frontend (Bootcamp)",
+          "company": "Academia Geek",
+          "location": "Medellín, Colombia (Remoto)",
+          "period": "2021 – 2022",
+          "highlights": [
+            "Construcción de aplicaciones web SPA interactivas utilizando React y JavaScript (ES6+).",
+            "Maquetación de interfaces responsive de alta fidelidad a partir de prototipos en Figma bajo metodología Scrum."
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "title": "Proyectos destacados",
+      "technologiesAria": "Tecnologías de",
+      "items": [
+        {
+          "id": "catalogo",
+          "name": "Catálogo Digital MVP",
+          "technologies": [
+            "React",
+            "TypeScript",
+            "React Router",
+            "Supabase",
+            "Tailwind CSS"
+          ],
+          "highlights": [
+            "Implementé sistema de autenticación persistente y control de acceso a rutas protegidas mediante Supabase Auth y React Router.",
+            "Diseñé e integré operaciones CRUD completas conectadas a una base de datos relacional PostgreSQL en la nube.",
+            "Construí un panel administrativo responsive optimizado con Tailwind CSS para uso en dispositivos móviles."
+          ]
+        },
+        {
+          "id": "playground",
+          "name": "Code Playground",
+          "technologies": [
+            "React",
+            "Monaco Editor",
+            "JavaScript",
+            "CSS3"
+          ],
+          "highlights": [
+            "Integré Monaco Editor gestionando la sincronización de estado en tiempo real para HTML, CSS y JavaScript.",
+            "Implementé un sandbox de ejecución aislado mediante iframes para garantizar la seguridad durante el renderizado.",
+            "Diseñé una arquitectura modular de componentes reutilizables enfocada en la optimización del rendimiento."
+          ]
+        },
+        {
+          "id": "escolar",
+          "name": "Sistema de Gestión Escolar (escolar-next)",
+          "technologies": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "Redux",
+            "Supabase"
+          ],
+          "highlights": [
+            "Desarrollé arquitectura con renderizado híbrido (SSR / SSG) en Next.js para maximizar la velocidad de carga.",
+            "Estructuré la gestión de estado global y modelos de datos relacionales para múltiples niveles de permisos."
+          ]
+        }
+      ]
+    },
+    "skills": {
+      "title": "Habilidades técnicas",
+      "groups": [
+        {
+          "label": "Frontend",
+          "items": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "JavaScript (ES6+)",
+            "HTML5",
+            "CSS3",
+            "Tailwind CSS",
+            "SASS",
+            "Redux",
+            "React Router",
+            "Vite"
+          ]
+        },
+        {
+          "label": "Backend y bases de datos",
+          "items": [
+            "Node.js",
+            "Supabase",
+            "Firebase",
+            "REST APIs",
+            "PostgreSQL",
+            "Python"
+          ]
+        },
+        {
+          "label": "Herramientas y entorno",
+          "items": [
+            "Git",
+            "GitHub",
+            "Vercel",
+            "Cloudflare Pages",
+            "Docker",
+            "Linux (Debian/Ubuntu)",
+            "WordPress",
+            "WooCommerce",
+            "Figma"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "title": "Educación y certificaciones",
+      "items": [
+        {
+          "title": "Desarrollo Web Frontend",
+          "issuer": "Academia Geek",
+          "period": "2021 – 2022"
+        },
+        {
+          "title": "Google Cybersecurity Professional Certificate",
+          "issuer": "Google / Coursera"
+        },
+        {
+          "title": "React: De cero a experto",
+          "issuer": "Codea Rock"
+        },
+        {
+          "title": "Desarrollo Web",
+          "issuer": "MinTIC"
+        }
+      ]
+    },
+    "links": {
+      "code": "Código en GitHub",
+      "demo": "Demo en vivo"
+    }
   },
   "footer": {
     "eyebrow": "Contacto",

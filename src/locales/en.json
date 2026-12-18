@@ -100,15 +100,170 @@
   },
   "resume": {
     "title": "Resume",
-    "description": "View my experience or download the document as a PDF.",
+    "description": "Explore my experience, projects, and skills, or download the resume as a PDF.",
     "download": "Download resume",
     "open": "Open in a new tab",
     "filePath": "/Assets/Juan%20Sebastian%20Giraldo%20Varon_resume.pdf",
     "downloadName": "Sebastian-Giraldo-Resume.pdf",
-    "pdfAria": "Sebastian Giraldo's resume in PDF format",
-    "fallbackPrefix": "Your browser cannot display the PDF directly. You can",
-    "fallbackLink": "download the resume here",
-    "fallbackSuffix": "."
+    "name": "Juan Sebastián Giraldo Varón",
+    "role": "Frontend Developer · React · Next.js · TypeScript · Technical Support",
+    "contacts": {
+      "aria": "Contact details",
+      "profilesAria": "Professional profiles",
+      "location": "Ibagué, Colombia",
+      "email": "jusegiraldo76@gmail.com",
+      "phone": "+57 320 445 3950"
+    },
+    "summary": {
+      "title": "Professional summary",
+      "text": "Frontend Developer specializing in React, Next.js, and TypeScript, backed by a robust foundation in web architecture, REST API consumption, and integration with relational and non-relational databases (Supabase, PostgreSQL, Firebase). Experienced in building dynamic, high-performance web applications focused on component modularity and responsive UI/UX design. Brings over 10 years of professional background in IT infrastructure, system diagnosis, and technical support, offering advanced troubleshooting capabilities, high adaptability, and rapid incident resolution in production environments."
+    },
+    "experience": {
+      "title": "Work experience",
+      "items": [
+        {
+          "role": "Freelance Web Developer & IT Consultant",
+          "company": "Self-Employed",
+          "location": "Ibagué, Colombia",
+          "period": "2010 – Present",
+          "highlights": [
+            "Developed, styled, and maintained transactional WooCommerce and WordPress sites, enhancing technical SEO and core web vitals.",
+            "Provided hardware, local network, and Linux environment diagnostic, corrective maintenance, and infrastructure troubleshooting.",
+            "Implemented custom UI components, navigation logic, and emergency production bug fixes for small-to-medium business clients."
+          ]
+        },
+        {
+          "role": "Frontend Developer (Bootcamp Trainee)",
+          "company": "Academia Geek",
+          "location": "Medellín, Colombia (Remote)",
+          "period": "2021 – 2022",
+          "highlights": [
+            "Built interactive Single Page Applications (SPAs) leveraging React and modern ES6+ JavaScript.",
+            "Converted high-fidelity Figma prototypes into fully responsive, accessible UI layouts using Agile/Scrum methodologies."
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "title": "Featured projects",
+      "technologiesAria": "Technologies for",
+      "items": [
+        {
+          "id": "catalogo",
+          "name": "Digital Catalog MVP",
+          "technologies": [
+            "React",
+            "TypeScript",
+            "React Router",
+            "Supabase",
+            "Tailwind CSS"
+          ],
+          "highlights": [
+            "Engineered persistent authentication and protected route access control utilizing Supabase Auth and React Router.",
+            "Designed and integrated full CRUD operations connected to a cloud-hosted PostgreSQL relational database.",
+            "Built an optimized, mobile-responsive administration panel tailored with Tailwind CSS."
+          ]
+        },
+        {
+          "id": "playground",
+          "name": "Code Playground",
+          "technologies": [
+            "React",
+            "Monaco Editor",
+            "JavaScript",
+            "CSS3"
+          ],
+          "highlights": [
+            "Integrated Monaco Editor with real-time state synchronization for HTML, CSS, and JavaScript.",
+            "Implemented an isolated execution sandbox using iframe elements to ensure runtime security during rendering.",
+            "Architected a modular system of reusable components focused on frontend execution performance."
+          ]
+        },
+        {
+          "id": "escolar",
+          "name": "School Management System (escolar-next)",
+          "technologies": [
+            "Next.js",
+            "React",
+            "TypeScript",
+            "Redux",
+            "Supabase"
+          ],
+          "highlights": [
+            "Developed hybrid rendering architecture (SSR / SSG) in Next.js to maximize initial load speed and SEO performance.",
+            "Structured global state management and relational data models tailored for multi-level permission roles."
+          ]
+        }
+      ]
+    },
+    "skills": {
+      "title": "Technical skills",
+      "groups": [
+        {
+          "label": "Frontend",
+          "items": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "JavaScript (ES6+)",
+            "HTML5",
+            "CSS3",
+            "Tailwind CSS",
+            "SASS",
+            "Redux",
+            "React Router",
+            "Vite"
+          ]
+        },
+        {
+          "label": "Backend & databases",
+          "items": [
+            "Node.js",
+            "Supabase",
+            "Firebase",
+            "REST APIs",
+            "PostgreSQL",
+            "Python"
+          ]
+        },
+        {
+          "label": "Tools & environment",
+          "items": [
+            "Git",
+            "GitHub",
+            "Vercel",
+            "Cloudflare Pages",
+            "Docker",
+            "Linux (Debian/Ubuntu)",
+            "WordPress",
+            "WooCommerce",
+            "Figma"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "title": "Education & certifications",
+      "items": [
+        {
+          "title": "Frontend Web Development Diploma",
+          "issuer": "Academia Geek",
+          "period": "2021 – 2022"
+        },
+        {
+          "title": "Google Cybersecurity Professional Certificate",
+          "issuer": "Google / Coursera"
+        },
+        {
+          "title": "React: Zero to Expert",
+          "issuer": "Codea Rock"
+        }
+      ]
+    },
+    "links": {
+      "code": "Code on GitHub",
+      "demo": "Live demo"
+    }
   },
   "footer": {
     "eyebrow": "Contact",
