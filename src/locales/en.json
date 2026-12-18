@@ -1,0 +1,147 @@
+{
+  "language": {
+    "label": "Select language",
+    "es": "Spanish",
+    "en": "English"
+  },
+  "skipLink": "Skip to main content",
+  "theme": {
+    "light": "Switch to light theme",
+    "dark": "Switch to dark theme"
+  },
+  "scrollToTop": "Back to the top of the page",
+  "nav": {
+    "primaryAria": "Main navigation",
+    "brandAria": "Go to home",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "home": "Home",
+    "about": "About me",
+    "projects": "Projects",
+    "trajectory": "Experience"
+  },
+  "home": {
+    "greeting": "Hi everyone!",
+    "waveLabel": "Waving hand",
+    "nameIntro": "I'm",
+    "intro": "I build functional web applications and clear experiences with JavaScript, React, Next.js, and Node.js.",
+    "viewProjects": "View my projects",
+    "contact": "Contact me",
+    "heroImageAlt": "Illustration of a developer working on a web application",
+    "aboutTitlePrefix": "LET ME TELL YOU",
+    "aboutTitleHighlight": "A LITTLE",
+    "aboutTitleSuffix": "ABOUT MYSELF",
+    "aboutParagraph1": "I am a web developer who enjoys turning ideas into functional applications, paying attention to both user experience and code quality. 🚀",
+    "aboutTechPrefix": "I mainly work with",
+    "technologyConjunction": "and",
+    "aboutTechSuffix": "I enjoy learning, solving problems, and building solutions that address real needs.",
+    "avatarAlt": "Illustrated avatar of Sebastian Giraldo",
+    "specialtiesLabel": "Specialties: Front-End Web Development, React, Next.js, and Node.js.",
+    "roles": [
+      "Front-End Web Developer",
+      "React and Next.js Specialist",
+      "Full-Stack Developer with Node.js"
+    ]
+  },
+  "about": {
+    "titlePrefix": "Get to know",
+    "titleHighlight": "more about me",
+    "imageAlt": "Illustration of Sebastian working in his development space",
+    "greeting": "Hi, I'm",
+    "locationPrefix": "from",
+    "location": "Ibagué, Colombia",
+    "biography": "I build applications independently and enjoy turning specific needs into useful web solutions. My work focuses on JavaScript and its ecosystem, especially React, Next.js, and Node.js.",
+    "activitiesIntro": "Besides coding, I love spending time on other activities:",
+    "activities": [
+      "Continuously learning new skills",
+      "Playing video games",
+      "Traveling"
+    ],
+    "quote": "“Discipline is the key to turning dreams into tangible realities.”",
+    "skillsTitlePrefix": "Professional",
+    "skillsTitleHighlight": "skillset",
+    "toolsTitleHighlight": "Tools",
+    "toolsTitleSuffix": "I use",
+    "techStackAria": "Technologies I use",
+    "toolStackAria": "Tools I use"
+  },
+  "projects": {
+    "titlePrefix": "Selected",
+    "titleHighlight": "projects",
+    "intro": "A selection of applications I have worked on, featuring their main functionality, technologies, and links to explore them.",
+    "technologiesLabel": "Technologies used in",
+    "viewCode": "View code",
+    "viewDemo": "Live demo",
+    "codeAria": "View the GitHub code for",
+    "demoAria": "Open the live demo of",
+    "items": {
+      "codePlayground": {
+        "title": "Code Playground",
+        "description": "Interactive playground to experiment with HTML, CSS, and JavaScript in the browser, without setting up a local environment.",
+        "highlights": [
+          "Real-time code editing and preview.",
+          "Monaco Editor, delivering an experience similar to Visual Studio Code."
+        ],
+        "imgAlt": "Illustration of the Code Playground project"
+      },
+      "catalogoYa": {
+        "title": "CatalogoYa — Digital Catalog",
+        "status": "MVP in production",
+        "traction": "15 current users",
+        "description": "A web product that helps small businesses create catalogs, manage products, and receive organized orders through WhatsApp.",
+        "highlights": [
+          "Authentication and product management.",
+          "Admin dashboard and data management with Supabase.",
+          "Orders prepared for sending via WhatsApp."
+        ],
+        "imgAlt": "Illustration of the CatalogoYa project"
+      }
+    }
+  },
+  "resume": {
+    "title": "Resume",
+    "description": "View my experience or download the document as a PDF.",
+    "download": "Download resume",
+    "open": "Open in a new tab",
+    "filePath": "/Assets/Juan%20Sebastian%20Giraldo%20Varon_resume.pdf",
+    "downloadName": "Sebastian-Giraldo-Resume.pdf",
+    "pdfAria": "Sebastian Giraldo's resume in PDF format",
+    "fallbackPrefix": "Your browser cannot display the PDF directly. You can",
+    "fallbackLink": "download the resume here",
+    "fallbackSuffix": "."
+  },
+  "footer": {
+    "eyebrow": "Contact",
+    "title": "Have a project in mind?",
+    "description": "If you want to build a web solution or simply talk about an idea, write to me. I'd love to hear about it.",
+    "email": "Send an email",
+    "whatsapp": "Let's chat on WhatsApp",
+    "whatsappMessage": "Hi Sebastian, I saw your portfolio and would like to talk to you.",
+    "whatsappAria": "Chat with Sebastian on WhatsApp",
+    "directContactAria": "Direct contact information",
+    "identity": "Web development with React, Next.js, and Node.js.",
+    "socialAria": "Social media",
+    "githubAria": "Visit Sebastian's GitHub",
+    "linkedinAria": "Visit Sebastian's LinkedIn",
+    "instagramAria": "Visit Sebastian's Instagram"
+  },
+  "seo": {
+    "defaultTitle": "Sebastian Giraldo | Web Developer",
+    "defaultDescription": "Sebastian Giraldo's portfolio, a web developer specializing in JavaScript, React, Next.js, and Node.js. Explore his projects and contact information.",
+    "home": {
+      "description": "Sebastian Giraldo's portfolio, a web developer specializing in JavaScript, React, Next.js, and Node.js. Explore his projects and contact information."
+    },
+    "about": {
+      "title": "About me",
+      "description": "Meet Sebastian Giraldo, a web developer from Ibagué, Colombia. Discover his skills in JavaScript, React, Next.js, and Node.js, and the tools he uses."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Explore Sebastian Giraldo's web projects: CatalogoYa, a catalog and WhatsApp ordering MVP with 15 current users, and a code playground built with React."
+    },
+    "resume": {
+      "title": "Resume",
+      "description": "View and download Sebastian Giraldo's resume, a web developer with experience in JavaScript, React, Next.js, and Node.js."
+    }
+  }
+}

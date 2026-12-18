@@ -47,3 +47,14 @@ pnpm lint              # Análisis estático
 pnpm build             # Build de producción
 pnpm start --port 3000 # Servir el build de producción
 ```
+
+## 🌐 Idiomas
+
+El portafolio está disponible en español e inglés:
+
+- Español: `/`, `/about`, `/projects` y `/resume`.
+- Inglés: `/en`, `/en/about`, `/en/projects` y `/en/resume`.
+
+El selector de la navegación cambia el idioma sin abandonar la página actual. Los textos se mantienen en `src/locales/es.json` y `src/locales/en.json`; el currículum y el manifest también se seleccionan según el idioma.
+
+Para generar URLs absolutas en `canonical`, `og:url` y `hreflang`, copia `.env.example` como `.env.local` y reemplaza el valor de `NEXT_PUBLIC_SITE_URL` por el dominio público del portafolio, sin barra al final. Configura la misma variable en el entorno de despliegue.

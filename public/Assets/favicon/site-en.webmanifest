@@ -1,0 +1,23 @@
+{
+  "name": "Sebastian Giraldo | Portfolio",
+  "short_name": "Sebastian Giraldo",
+  "description": "Sebastian Giraldo's web development portfolio",
+  "start_url": "/en",
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/Assets/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/Assets/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ff8a00",
+  "background_color": "#0b0b0c",
+  "display": "standalone"
+}

@@ -3,6 +3,7 @@ import Button from "react-bootstrap/Button";
 import Card from "react-bootstrap/Card";
 import { BsGithub } from "react-icons/bs";
 import { CgWebsite } from "react-icons/cg";
+import { useTranslation } from "../../i18n/useTranslation";
 
 function ProjectCards({
   title,
@@ -18,6 +19,8 @@ function ProjectCards({
   ghLink,
   demoLink,
 }) {
+  const { copy } = useTranslation();
+
   return (
     <Card className="project-card-view">
       <Image
@@ -43,7 +46,10 @@ function ProjectCards({
           ))}
         </ul>
 
-        <ul className="project-technologies" aria-label={`Tecnologías de ${title}`}>
+        <ul
+          className="project-technologies"
+          aria-label={`${copy.projects.technologiesLabel} ${title}`}
+        >
           {technologies.map((technology) => (
             <li key={technology}>{technology}</li>
           ))}
@@ -55,9 +61,9 @@ function ProjectCards({
             href={ghLink}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Ver el código de ${title} en GitHub`}
+            aria-label={`${copy.projects.codeAria} ${title}`}
           >
-            <BsGithub aria-hidden="true" /> Ver código
+            <BsGithub aria-hidden="true" /> {copy.projects.viewCode}
           </Button>
           {demoLink && (
             <Button
@@ -65,9 +71,9 @@ function ProjectCards({
               href={demoLink}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Abrir la demo de ${title}`}
+              aria-label={`${copy.projects.demoAria} ${title}`}
             >
-              <CgWebsite aria-hidden="true" /> Ver demo
+              <CgWebsite aria-hidden="true" /> {copy.projects.viewDemo}
             </Button>
           )}
         </div>

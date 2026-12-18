@@ -8,6 +8,7 @@ import {
   DiReact,
 } from "react-icons/di";
 import { SiFirebase, SiNextdotjs } from "react-icons/si";
+import { useTranslation } from "../../i18n/useTranslation";
 
 const technologies = [
   { name: "JavaScript", Icon: DiJavascript1 },
@@ -21,8 +22,10 @@ const technologies = [
 ];
 
 function Techstack() {
+  const { copy } = useTranslation();
+
   return (
-    <Row className="stack-list" aria-label="Tecnologías que utilizo">
+    <Row className="stack-list" aria-label={copy.about.techStackAria}>
       {technologies.map(({ name, Icon }) => (
         <Col xs={6} sm={4} md={3} lg={2} key={name} className="tech-icon-col">
           <div className="tech-icons">

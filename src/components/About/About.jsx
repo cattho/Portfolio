@@ -1,11 +1,14 @@
 import Image from "next/image";
 import { Col, Container, Row } from "react-bootstrap";
 import aboutImage from "../../../public/Assets/about.png";
+import { useTranslation } from "../../i18n/useTranslation";
 import Aboutcard from "./AboutCard";
 import Techstack from "./Techstack";
 import Toolstack from "./Toolstack";
 
 function About() {
+  const { copy } = useTranslation();
+
   return (
     <Container fluid className="about-section">
       <Container>
@@ -19,26 +22,29 @@ function About() {
             }}
           >
             <h1 className="about-heading">
-              Conoce <strong className="orange">quién soy</strong>
+              {copy.about.titlePrefix}{" "}
+              <strong className="orange">{copy.about.titleHighlight}</strong>
             </h1>
             <Aboutcard />
           </Col>
           <Col md={5} className="about-img">
             <Image
               src={aboutImage}
-              alt="Ilustración de Sebastian trabajando en su espacio de desarrollo"
+              alt={copy.about.imageAlt}
               className="img-fluid"
             />
           </Col>
         </Row>
         <h2 className="project-heading">
-          Habilidades <strong className="orange">profesionales</strong>
+          {copy.about.skillsTitlePrefix}{" "}
+          <strong className="orange">{copy.about.skillsTitleHighlight}</strong>
         </h2>
 
         <Techstack />
 
         <h2 className="project-heading">
-          <strong className="orange">Herramientas</strong> que uso
+          <strong className="orange">{copy.about.toolsTitleHighlight}</strong>{" "}
+          {copy.about.toolsTitleSuffix}
         </h2>
         <Toolstack />
       </Container>

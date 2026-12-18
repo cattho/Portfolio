@@ -3,6 +3,8 @@
   "short_name": "Sebastian Giraldo",
   "description": "Portafolio de desarrollo web de Sebastian Giraldo",
   "start_url": "/",
+  "lang": "es",
+  "dir": "ltr",
   "icons": [
     {
       "src": "/Assets/favicon/android-chrome-192x192.png",

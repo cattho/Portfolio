@@ -1,22 +1,20 @@
 import Typewriter from "typewriter-effect";
+import { useTranslation } from "../../i18n/useTranslation";
 
 function Type() {
+  const { locale, copy } = useTranslation();
+
   return (
     <>
-      <span className="visually-hidden">
-        Especialidades: Desarrollador Web Frontend, React, Next.js y Node.js.
-      </span>
+      <span className="visually-hidden">{copy.home.specialtiesLabel}</span>
       <span className="typewriter-static" aria-hidden="true">
-        Desarrollador Web Frontend
+        {copy.home.roles[0]}
       </span>
       <span className="typewriter-animated" aria-hidden="true">
         <Typewriter
+          key={locale}
           options={{
-            strings: [
-              "Desarrollador Web Frontend",
-              "Especialista en React y Next.js",
-              "Desarrollador Full Stack con Node.js",
-            ],
+            strings: copy.home.roles,
             autoStart: true,
             loop: true,
             delay: 60,

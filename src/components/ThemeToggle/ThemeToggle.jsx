@@ -1,36 +1,28 @@
+import { FiMoon, FiSun } from "react-icons/fi";
 import { useTheme } from "../../contexts/ThemeContext";
+import { useTranslation } from "../../i18n/useTranslation";
 
 const ThemeToggle = () => {
   const { theme, toggleTheme } = useTheme();
+  const { copy } = useTranslation();
   const isDark = theme === "dark";
-  const nextTheme = isDark ? "claro" : "oscuro";
-
-  const handleClick = (event) => {
-    event.preventDefault();
-    event.stopPropagation();
-    toggleTheme();
-  };
+  const nextThemeLabel = isDark ? copy.theme.light : copy.theme.dark;
 
   return (
-    <div className="theme-toggle-container">
-      <button
-        className={`theme-toggle ${theme}`}
-        onClick={handleClick}
-        onMouseDown={(event) => event.preventDefault()}
-        aria-label={`Modo ${isDark ? "oscuro" : "claro"} activado. Cambiar a modo ${nextTheme}`}
-        aria-pressed={isDark}
-        title={`Cambiar a modo ${nextTheme}`}
-        type="button"
-      >
-        <div className="toggle-track">
-          <div className="toggle-thumb">
-            <span className="toggle-icon" aria-hidden="true">
-              {isDark ? "☀️" : "🌙"}
-            </span>
-          </div>
-        </div>
-      </button>
-    </div>
+    <button
+      className={`nav-theme-toggle ${theme}`}
+      onClick={toggleTheme}
+      aria-label={nextThemeLabel}
+      aria-pressed={isDark}
+      title={nextThemeLabel}
+      type="button"
+    >
+      {isDark ? (
+        <FiSun aria-hidden="true" />
+      ) : (
+        <FiMoon aria-hidden="true" />
+      )}
+    </button>
   );
 };
 

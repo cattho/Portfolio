@@ -2,10 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { Col, Container, Row } from "react-bootstrap";
 import homeMain from "../../../public/Assets/home-main.svg";
+import { useTranslation } from "../../i18n/useTranslation";
 import Home2 from "./Home2";
 import Type from "./Type";
 
 function Home() {
+  const { copy } = useTranslation();
+
   return (
     <section>
       <Container fluid className="home-section" id="home">
@@ -13,21 +16,22 @@ function Home() {
           <Row className="align-items-center">
             <Col md={7} className="home-header">
               <p className="heading" data-testid="greeting">
-                ¡Hola a todos!{" "}
-                <span className="wave" role="img" aria-label="Mano saludando">
+                {copy.home.greeting}{" "}
+                <span
+                  className="wave"
+                  role="img"
+                  aria-label={copy.home.waveLabel}
+                >
                   👋🏻
                 </span>
               </p>
 
               <h1 className="heading-name">
-                Soy
+                {copy.home.nameIntro}
                 <strong className="main-name"> SEBASTIAN GIRALDO</strong>
               </h1>
 
-              <p className="home-intro">
-                Desarrollo aplicaciones web funcionales y experiencias claras
-                con JavaScript, React, Next.js y Node.js.
-              </p>
+              <p className="home-intro">{copy.home.intro}</p>
 
               <div className="home-typewriter">
                 <Type />
@@ -35,10 +39,10 @@ function Home() {
 
               <div className="hero-actions">
                 <Link className="hero-button hero-button-primary" href="/projects">
-                  Ver mis proyectos
+                  {copy.home.viewProjects}
                 </Link>
                 <a className="hero-button hero-button-secondary" href="#contacto">
-                  Contactarme
+                  {copy.home.contact}
                 </a>
               </div>
             </Col>
@@ -46,7 +50,7 @@ function Home() {
             <Col md={5} className="home-main-image">
               <Image
                 src={homeMain}
-                alt="Ilustración de un desarrollador trabajando en una aplicación web"
+                alt={copy.home.heroImageAlt}
                 className="home-illustration"
                 priority
               />

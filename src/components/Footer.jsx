@@ -2,43 +2,41 @@ import { Container } from "react-bootstrap";
 import { AiFillGithub, AiFillInstagram } from "react-icons/ai";
 import { FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 import { FiMail, FiPhone } from "react-icons/fi";
+import { useTranslation } from "../i18n/useTranslation";
 
 const email = "jusegiraldo76@gmail.com";
 const phone = "+573204453950";
-const whatsappMessage = encodeURIComponent(
-  "Hola Sebastian, vi tu portafolio y me gustaría hablar contigo."
-);
 
 function Footer() {
+  const { copy } = useTranslation();
+  const whatsappMessage = encodeURIComponent(copy.footer.whatsappMessage);
+
   return (
     <footer className="site-footer" id="contacto">
       <Container>
         <section className="contact-cta" aria-labelledby="contact-title">
-          <p className="contact-eyebrow">Contacto</p>
-          <h2 id="contact-title">¿Tienes un proyecto en mente?</h2>
-          <p className="contact-description">
-            Si quieres crear una solución web o simplemente conversar sobre una
-            idea, escríbeme. Me encantará conocerla.
-          </p>
+          <p className="contact-eyebrow">{copy.footer.eyebrow}</p>
+          <h2 id="contact-title">{copy.footer.title}</h2>
+          <p className="contact-description">{copy.footer.description}</p>
 
           <div className="contact-actions">
             <a className="contact-button contact-button-primary" href={`mailto:${email}`}>
               <FiMail aria-hidden="true" />
-              Enviar un correo
+              {copy.footer.email}
             </a>
             <a
               className="contact-button contact-button-secondary"
               href={`https://wa.me/573204453950?text=${whatsappMessage}`}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Conversar con Sebastian por WhatsApp"
+              aria-label={copy.footer.whatsappAria}
             >
               <FaWhatsapp aria-hidden="true" />
-              Hablemos por WhatsApp
+              {copy.footer.whatsapp}
             </a>
           </div>
 
-          <div className="contact-direct" aria-label="Datos de contacto directo">
+          <div className="contact-direct" aria-label={copy.footer.directContactAria}>
             <a href={`mailto:${email}`}>
               <FiMail aria-hidden="true" /> {email}
             </a>
@@ -52,16 +50,16 @@ function Footer() {
         <div className="footer-bottom">
           <div className="footer-identity">
             <strong>Sebastian Giraldo</strong>
-            <p>Desarrollo web con React, Next.js y Node.js.</p>
+            <p>{copy.footer.identity}</p>
           </div>
 
-          <ul className="footer-social-links" aria-label="Redes sociales">
+          <ul className="footer-social-links" aria-label={copy.footer.socialAria}>
             <li>
               <a
                 href="https://github.com/cattho"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Visitar el GitHub de Sebastian"
+                aria-label={copy.footer.githubAria}
               >
                 <AiFillGithub aria-hidden="true" />
               </a>
@@ -71,7 +69,7 @@ function Footer() {
                 href="https://www.linkedin.com/in/juan-sebastian-giraldo-varon-cattho/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Visitar el LinkedIn de Sebastian"
+                aria-label={copy.footer.linkedinAria}
               >
                 <FaLinkedinIn aria-hidden="true" />
               </a>
@@ -81,7 +79,7 @@ function Footer() {
                 href="https://www.instagram.com/jgato76/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Visitar el Instagram de Sebastian"
+                aria-label={copy.footer.instagramAria}
               >
                 <AiFillInstagram aria-hidden="true" />
               </a>

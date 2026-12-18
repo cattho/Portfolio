@@ -2,8 +2,11 @@ import Image from "next/image";
 import { Col, Container, Row } from "react-bootstrap";
 import Tilt from "react-parallax-tilt";
 import avatar from "../../../public/Assets/avatar.svg";
+import { useTranslation } from "../../i18n/useTranslation";
 
 function Home2() {
+  const { copy } = useTranslation();
+
   return (
     <Container fluid className="home-about-section" id="about">
       <Container>
@@ -14,21 +17,20 @@ function Home2() {
             data-testid="home-about-section"
           >
             <h2 className="home-about-title">
-              DÉJAME CONTARTE <span className="orange">UN POCO</span> SOBRE MÍ
+              {copy.home.aboutTitlePrefix}{" "}
+              <span className="orange">{copy.home.aboutTitleHighlight}</span>{" "}
+              {copy.home.aboutTitleSuffix}
             </h2>
             <div className="home-about-body">
+              <p>{copy.home.aboutParagraph1}</p>
               <p>
-                Soy desarrollador web y me gusta transformar ideas en
-                aplicaciones funcionales, cuidando tanto la experiencia de uso
-                como la calidad del código. 🚀
-              </p>
-              <p>
-                Trabajo principalmente con <strong className="orange">JavaScript</strong>,{" "}
+                {copy.home.aboutTechPrefix}{" "}
+                <strong className="orange">JavaScript</strong>,{" "}
                 <strong className="orange">React</strong>,{" "}
-                <strong className="orange">Next.js</strong> y{" "}
-                <strong className="orange">Node.js</strong>. Disfruto aprender,
-                resolver problemas y construir soluciones que respondan a
-                necesidades reales.
+                <strong className="orange">Next.js</strong>{" "}
+                {copy.home.technologyConjunction}{" "}
+                <strong className="orange">Node.js</strong>.{" "}
+                {copy.home.aboutTechSuffix}
               </p>
             </div>
           </Col>
@@ -37,7 +39,7 @@ function Home2() {
               <Image
                 src={avatar}
                 className="img-fluid"
-                alt="Avatar ilustrado de Sebastian Giraldo"
+                alt={copy.home.avatarAlt}
               />
             </Tilt>
           </Col>

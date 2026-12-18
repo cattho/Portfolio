@@ -1,38 +1,30 @@
 import Card from "react-bootstrap/Card";
 import { ImPointRight } from "react-icons/im";
+import { useTranslation } from "../../i18n/useTranslation";
 
 function AboutCard() {
+  const { copy } = useTranslation();
+
   return (
     <Card className="quote-card-view">
       <Card.Body>
         <p className="about-biography">
-          Hola, soy <span className="orange">Sebastian Giraldo</span>, de{" "}
-          <span className="orange">Ibagué, Colombia</span>.
+          {copy.about.greeting}{" "}
+          <span className="orange">Sebastian Giraldo</span>,{" "}
+          {copy.about.locationPrefix}{" "}
+          <span className="orange">{copy.about.location}</span>.
         </p>
-        <p className="about-biography">
-          Desarrollo aplicaciones de forma autónoma y disfruto convertir
-          necesidades concretas en soluciones web útiles. Mi trabajo se centra
-          en JavaScript y su ecosistema, especialmente React, Next.js y Node.js.
-        </p>
-        <p className="about-biography">
-          Además de desarrollar, me encanta dedicar tiempo a otras actividades:
-        </p>
+        <p className="about-biography">{copy.about.biography}</p>
+        <p className="about-biography">{copy.about.activitiesIntro}</p>
         <ul className="about-activities">
-          <li className="about-activity">
-            <ImPointRight aria-hidden="true" /> Aprender continuamente nuevas habilidades
-          </li>
-          <li className="about-activity">
-            <ImPointRight aria-hidden="true" /> Jugar videojuegos
-          </li>
-          <li className="about-activity">
-            <ImPointRight aria-hidden="true" /> Viajar
-          </li>
+          {copy.about.activities.map((activity) => (
+            <li className="about-activity" key={activity}>
+              <ImPointRight aria-hidden="true" /> {activity}
+            </li>
+          ))}
         </ul>
 
-        <blockquote className="about-quote">
-          “La disciplina es la clave para transformar sueños en realidades
-          tangibles”.
-        </blockquote>
+        <blockquote className="about-quote">{copy.about.quote}</blockquote>
       </Card.Body>
     </Card>
   );

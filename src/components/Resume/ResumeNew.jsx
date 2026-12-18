@@ -2,23 +2,25 @@ import Button from "react-bootstrap/Button";
 import { Col, Container, Row } from "react-bootstrap";
 import { AiOutlineDownload } from "react-icons/ai";
 import { BiLinkExternal } from "react-icons/bi";
+import { useTranslation } from "../../i18n/useTranslation";
 
 function ResumeNew() {
-  const cvPath = "/Assets/JUAN_SEBASTIAN_GIRALDO_VARON_CV.pdf";
+  const { copy } = useTranslation();
+  const cvPath = copy.resume.filePath;
 
   return (
     <Container fluid className="resume-section">
       <Row className="justify-content-center">
         <Col xs={12} className="resume-header">
-          <h1>Currículum</h1>
-          <p>Consulta mi experiencia o descarga el documento en formato PDF.</p>
+          <h1>{copy.resume.title}</h1>
+          <p>{copy.resume.description}</p>
           <div className="resume-actions">
             <Button
               variant="primary"
               href={cvPath}
-              download="CV-Sebastian-Giraldo.pdf"
+              download={copy.resume.downloadName}
             >
-              <AiOutlineDownload aria-hidden="true" /> Descargar CV
+              <AiOutlineDownload aria-hidden="true" /> {copy.resume.download}
             </Button>
             <Button
               variant="outline-primary"
@@ -27,7 +29,7 @@ function ResumeNew() {
               rel="noopener noreferrer"
               className="resume-open-button"
             >
-              <BiLinkExternal aria-hidden="true" /> Abrir en otra pestaña
+              <BiLinkExternal aria-hidden="true" /> {copy.resume.open}
             </Button>
           </div>
         </Col>
@@ -40,14 +42,14 @@ function ResumeNew() {
           width="100%"
           height="800px"
           className="resume-viewer"
-          aria-label="Currículum de Sebastian Giraldo en formato PDF"
+          aria-label={copy.resume.pdfAria}
         >
           <p>
-            Tu navegador no puede mostrar el PDF directamente. Puedes{" "}
-            <a href={cvPath} download="CV-Sebastian-Giraldo.pdf">
-              descargar el currículum aquí
+            {copy.resume.fallbackPrefix}{" "}
+            <a href={cvPath} download={copy.resume.downloadName}>
+              {copy.resume.fallbackLink}
             </a>
-            .
+            {copy.resume.fallbackSuffix}
           </p>
         </object>
       </Row>
