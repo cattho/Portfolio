@@ -6,7 +6,7 @@ export default function ProjectsPage() {
     <>
       <SEO
         title="Proyectos"
-        description="Explora los proyectos web de Sebastian Giraldo: CatalogoYa, una solución de catálogos y pedidos por WhatsApp, y un playground de código con React."
+        description="Explora los proyectos web de Sebastian Giraldo: CatalogoYa, un MVP de catálogos y pedidos por WhatsApp con 15 usuarios actuales, y un playground de código con React."
       />
       <Projects />
     </>

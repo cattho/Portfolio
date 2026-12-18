@@ -6,6 +6,8 @@ import { CgWebsite } from "react-icons/cg";
 
 function ProjectCards({
   title,
+  status,
+  traction,
   description,
   highlights,
   technologies,
@@ -27,6 +29,12 @@ function ProjectCards({
       />
       <Card.Body className="d-flex flex-column">
         <Card.Title>{title}</Card.Title>
+        {(status || traction) && (
+          <div className="project-product-meta">
+            {status && <span className="project-status">{status}</span>}
+            {traction && <span className="project-traction">{traction}</span>}
+          </div>
+        )}
         <Card.Text>{description}</Card.Text>
 
         <ul className="project-highlights">

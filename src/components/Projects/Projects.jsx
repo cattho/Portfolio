@@ -20,8 +20,10 @@ const projects = [
   },
   {
     title: "CatalogoYa — Catálogo digital",
+    status: "MVP en producción",
+    traction: "15 usuarios actuales",
     description:
-      "Solución para que pequeños negocios creen su catálogo, administren productos y reciban pedidos organizados a través de WhatsApp.",
+      "Producto web para que pequeños negocios creen su catálogo, administren productos y reciban pedidos organizados a través de WhatsApp.",
     highlights: [
       "Autenticación y administración de productos.",
       "Panel administrativo y gestión de datos con Supabase.",
@@ -33,7 +35,7 @@ const projects = [
     imgHeight: 556,
     imgAlt: "Ilustración del proyecto CatalogoYa",
     ghLink: "https://github.com/cattho/digital-catalog",
-    demoLink: "https://digital-catalog.catalogoya.workers.dev",
+    demoLink: "https://digital-catalog.cattho.workers.dev",
   },
 ];
 
