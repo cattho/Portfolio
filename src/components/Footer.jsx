@@ -20,9 +20,12 @@ function Footer() {
           <p className="contact-description">{copy.footer.description}</p>
 
           <div className="contact-actions">
-            <a className="contact-button contact-button-primary" href={`mailto:${email}`}>
+            <a
+              className="contact-button contact-button-primary"
+              href={`mailto:${email}`}
+            >
               <FiMail aria-hidden="true" />
-              {copy.footer.email}
+              Contactame por correo
             </a>
             <a
               className="contact-button contact-button-secondary"
@@ -32,17 +35,7 @@ function Footer() {
               aria-label={copy.footer.whatsappAria}
             >
               <FaWhatsapp aria-hidden="true" />
-              {copy.footer.whatsapp}
-            </a>
-          </div>
-
-          <div className="contact-direct" aria-label={copy.footer.directContactAria}>
-            <a href={`mailto:${email}`}>
-              <FiMail aria-hidden="true" /> {email}
-            </a>
-            <span aria-hidden="true">·</span>
-            <a href={`tel:${phone}`}>
-              <FiPhone aria-hidden="true" /> +57 320 445 3950
+              Contactame por WhatsApp
             </a>
           </div>
         </section>
@@ -53,7 +46,10 @@ function Footer() {
             <p>{copy.footer.identity}</p>
           </div>
 
-          <ul className="footer-social-links" aria-label={copy.footer.socialAria}>
+          <ul
+            className="footer-social-links"
+            aria-label={copy.footer.socialAria}
+          >
             <li>
               <a
                 href="https://github.com/cattho"
@@ -74,20 +70,10 @@ function Footer() {
                 <FaLinkedinIn aria-hidden="true" />
               </a>
             </li>
-            <li>
-              <a
-                href="https://www.instagram.com/jgato76/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={copy.footer.instagramAria}
-              >
-                <AiFillInstagram aria-hidden="true" />
-              </a>
-            </li>
           </ul>
 
           <p className="footer-copyright">
-            © {new Date().getFullYear()} Sebastian Giraldo
+            © {new Date().getFullYear()} Echo con amor, cattho
           </p>
         </div>
       </Container>
